@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universi i Jetës - Azoti, Fosfori, Squfuri</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- FONT REAL SCI-FI -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<!-- THREE.JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+<header class="nav">
+    <h1>UNIVERSI I JETËS</h1>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1 class="glow">TOKA & ELEMENTET JETËSORE</h1>
+    <p>Azoti • Fosfori • Squfuri</p>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+    <h2>Hyrje</h2>
+    <p>
+        Toka është një sistem biologjik dhe kimik i gjallë.
+        Jetën e mbajnë tre elemente kryesore: Azoti, Fosfori dhe Squfuri.
+    </p>
+</section>
+
+<!-- AZOTI -->
+<section class="section box">
+    <h2>AZOTI (N)</h2>
+    <p>
+        Azoti përbën 78% të atmosferës së Tokës.
+        Është i domosdoshëm për ADN dhe proteina.
+      Është gaz pa ngjyrë, pa erë dhe pa shije.
+      Roli në jetë:
+Ndihmon në rritjen e bimëve (plehrat azotike)
+Është pjesë e ciklit natyror të azotit në tokë
+Pa të, organizmat nuk mund të krijojnë proteina.
+    </p>
+</section>
+
+<!-- FOSFORI -->
+<section class="section box">
+    <h2>FOSFORI (P)</h2>
+    <p>
+       Gjendet në ATP (molekula e energjisë)
+Është pjesë e kockave dhe dhëmbëve
+Nuk gjendet i lirë në natyrë, por në minerale.
+    </p>
+</section>
+
+<!-- SQFURI -->
+<section class="section box">
+    <h2>SQFURI (S)</h2>
+    <p>
+        Squfuri ndihmon në strukturën e proteinave dhe enzimave.
+      Squfuri është një element pluhur ose kristalor i verdhë që i përket familjes së Kalkogjenit dhe jometaleve në tabelën periodike, përfaqësohet nga simboli kimik S dhe me numër rendor 16.
+    </p>
+</section>
+
+<!-- 🌍 3D EARTH -->
+<section class="section">
+    <h2>🌍 TOKA REALISTE 3D</h2>
+    <p>Rrotulloje me maus dhe eksploro planetin</p>
+    <div id="earth-container"></div>
+</section>
+
+<!-- CIKLE SHKENCORE -->
+<section class="section">
+    <h2>Cikli i Azotit</h2>
+    <p>
+     1. Azoti në atmosferë
+Rreth 78% e ajrit është azot (N₂)
+Por ky azot nuk mund të përdoret direkt nga bimët dhe kafshët
+Duhet të “shndërrohet” në forma të tjera
+ 2. Fiksimi i azotit
+
+Ky është hapi i parë i rëndësishëm.
+
+Bakteret në tokë dhe rrënjët e bimëve e kthejnë azotin nga ajri në amoniak (NH₃) ose nitrate (NO₃⁻)
+Rrufeja gjithashtu ndihmon në fiksimin e azotit gjatë stuhive
+
+ Kjo e bën azotin të përdorshëm për bimët
+
+ 3. Thithja nga bimët
+Bimët thithin nitratet nga toka
+I përdorin për të krijuar:
+proteina
+ADN
+klorofil
+
+ Këtu fillon të futet azoti në zinxhirin ushqimor
+
+ 4. Kalimi te kafshët
+Kafshët hanë bimë (ose kafshë të tjera)
+Marrin azotin përmes proteinave
+E përdorin për rritje dhe energji
+ 5. Degradimi (dekompozimi)
+Kur bimët dhe kafshët vdesin
+bakteret i zbërthejnë
+azoti kthehet në tokë si amoniak
+ 6. Denitrifikimi
+Disa baktere kthejnë nitratet përsëri në gaz azoti (N₂)
+Ky gaz kthehet në atmosferë
+
+ cikli mbyllet dhe fillon përsëri
+
+ Pse është i rëndësishëm cikli
+    </p>
+</section>
+
+<section class="section">
+    <h2>Cikli i Fosforit</h2>
+    <p>
+1. Shkëmbinjtë (burimi kryesor)
+Fosfori gjendet në shkëmbinj dhe minerale
+Me kalimin e kohës, erozioni i thyen shkëmbinjtë
+Fosfori lirohet në tokë dhe ujë
+ 2. Thithja nga bimët
+Bimët marrin fosfate nga toka
+I përdorin për:
+ADN dhe ARN
+rritje
+energji (ATP)
+ 3. Kalimi te kafshët
+Kafshët hanë bimë
+Marrin fosfor për:
+kocka
+dhëmbë
+energji qelizore
+ 4. Dekompozimi
+Organizmat vdesin
+bakteret i zbërthejnë
+fosfori kthehet në tokë
+5. Rrjedhja në ujë
+Disa fosfate shkojnë në lumenj dhe oqeane
+Kthehen përsëri në sedimente dhe shkëmbinj.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Cikli i Squfurit</h2>
+    <p>
+    1. Burimet natyrore
+Squfuri gjendet në:
+vullkane
+shkëmbinj
+oqeane
+Kur shpërthejnë vullkanet, lirojnë gazra squfuri
+ 2. Squfuri në atmosferë
+Squfuri mund të shkojë në ajër si gazra (SO₂)
+Kthehet në tokë përmes shiut (shi acid)
+ 3. Thithja nga bimët
+Bimët marrin sulfate nga toka
+I përdorin për të krijuar:
+aminoacide
+proteina
+ 4. Kalimi te kafshët
+Kafshët hanë bimë
+Marrin squfur për:
+proteina
+enzima
+ 5. Dekompozimi
+Kur organizmat vdesin
+bakteret e kthejnë squfurin në tokë ose gaz
+ 6. Në ujë
+Squfuri mund të depozitohet në oqeane
+Kthehet në sedimente
+    </p>
+</section>
+
+<!-- ANALIZË -->
+<section class="section">
+    <h2>Analizë Shkencore</h2>
+    <p>
+        Këto tre elemente janë baza e jetës në Tokë.
+        Pa to nuk ka ADN, nuk ka energji dhe nuk ka ekosistem.
+    </p>
+</section>
+
+<!-- PËRFUNDIM -->
+<section class="section">
+    <h2>Përfundim</h2>
+    <p>
+        Jeta në Tokë është rezultat i një balance kimike perfekte.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Projekt Shkencor</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- ❓ QUIZ -->
+<section class="section">
+    <h2>Test Njohurish</h2>
+
+    <div id="quiz-box">
+
+        <p id="question">Pyetja po ngarkohet...</p>
+
+        <div id="answers"></div>
+
+        <p id="score"></p>
+
+    </div>
+</section>
